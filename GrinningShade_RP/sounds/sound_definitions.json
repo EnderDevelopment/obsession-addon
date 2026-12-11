@@ -1,0 +1,37 @@
+{
+  "format_version": "1.8.0",
+  "sound_definitions": {
+    "umbra.shade.idle": {
+      "category": "hostile",
+      "min_distance": 12,
+      "sounds": [
+        { "name": "sounds/entity/grinning_shade/idle", "volume": 0.7 },
+        { "name": "sounds/entity/grinning_shade/idle2", "volume": 0.6 },
+        { "name": "sounds/entity/grinning_shade/idle3", "volume": 0.6 }
+      ]
+    },
+    "umbra.shade.hurt": {
+      "category": "hostile",
+      "min_distance": 12,
+      "sounds": [
+        { "name": "sounds/entity/grinning_shade/hurt", "volume": 0.8 },
+        { "name": "sounds/entity/grinning_shade/hurt2", "volume": 0.8 }
+      ]
+    },
+    "umbra.shade.death": {
+      "category": "hostile",
+      "min_distance": 16,
+      "sounds": [
+        { "name": "sounds/entity/grinning_shade/death", "volume": 0.9 }
+      ]
+    },
+    "umbra.shade.attack": {
+      "category": "hostile",
+      "min_distance": 12,
+      "sounds": [
+        { "name": "sounds/entity/grinning_shade/attack", "volume": 0.7 }
+      ]
+    }
+  },
+  "individual_sounds": {}
+}

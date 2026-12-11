@@ -1,0 +1,6 @@
+{
+  "entity.umbra:grinning_shade.name": "Grinning Shade",
+  "entity.umbra:grinning_shade.namefilter": "Grinning Shade",
+  "item.spawn_egg.entity.umbra:grinning_shade.name": "Grinning Shade Egg",
+  "itemGroup.name.miscFood": "Grinning Shade Egg"
+}

@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umbra:grinning_shade",
+      "materials": {
+        "default": "entity_alphatest_glint",
+        "glow": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/grinning_shade"
+      },
+      "geometry": {
+        "default": "geometry.umbra.grinning_shade"
+      },
+      "spawn_egg": {
+        "base_color": "#1a1024",
+        "overlay_color": "#b36bff"
+      },
+      "animations": {
+        "idle": "animation.umbra.grinning_shade.idle",
+        "walk": "animation.umbra.grinning_shade.walk",
+        "attack": "animation.umbra.grinning_shade.attack",
+        "look_at_target": "animation.umbra.grinning_shade.look_at_target",
+        "move": "controller.animation.umbra.grinning_shade.move"
+      },
+      "scripts": {
+        "animate": ["move"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#1a1a2e",
+        "overlay_color": "#9b59b6"
+      },
+      "enable_attachables": false
+    }
+  }
+}

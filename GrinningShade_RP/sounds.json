@@ -1,0 +1,30 @@
+{
+  "format_version": "1.8.0",
+  "sound_silent": false,
+  "entity_sounds": {
+    "entities": {
+      "umbra:grinning_shade": {
+        "volume": 1.0,
+        "pitch": [0.8, 1.2],
+        "events": {
+          "ambient": {
+            "sound": "umbra.shade.idle",
+            "volume": 1.0
+          },
+          "hurt": {
+            "sound": "umbra.shade.hurt",
+            "volume": 1.0
+          },
+          "death": {
+            "sound": "umbra.shade.death",
+            "volume": 1.0
+          },
+          "attack": {
+            "sound": "umbra.shade.attack",
+            "volume": 1.0
+          }
+        }
+      }
+    }
+  }
+}
